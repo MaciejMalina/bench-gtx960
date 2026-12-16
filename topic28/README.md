@@ -1,6 +1,6 @@
 # Temat 28: nowe małe modele na GTX 960 (4 GB)
 
-Stan 14.12.2026: testy napisane, **jeszcze nie uruchomione**.
+Stan 16.12.2026: **uruchomione i opublikowane** (strona `benchmarks/small-models-4gb.html` w repo homelab-hours.github.io, poprawiana ręcznie; `./run.sh page` daje tylko szkic). Surowe wyniki w `out/`; komórka qwen3.5 CPU 4k na stronie pochodzi z powtórki (7,2 zamiast 5,1 tok/s).
 
 Na serwerze: `cd ~/bench/topic28`, potem:
 
